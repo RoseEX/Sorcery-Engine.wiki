@@ -8,7 +8,7 @@ First, download [DB Browser for SQLite](https://sqlitebrowser.org/dl/), install 
 
 Drag 'playerdata.db' into the DB Browser window, you will be granted with something like this:
 
-<img width="1919" height="1006" alt="image" src="https://github.com/user-attachments/assets/6b5624a0-ed7c-470a-8abc-9187c3f565aa" />
+<img width="1279" height="670" alt="image" src="https://github.com/user-attachments/assets/6b5624a0-ed7c-470a-8abc-9187c3f565aa" />
 
 We don't wanna touch indexes, lets just focus on tables.
 
