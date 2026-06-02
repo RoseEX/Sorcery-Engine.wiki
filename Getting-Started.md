@@ -57,6 +57,8 @@ For your Editor changes to sync, you don't _have_ to close the client entirely, 
 
 Whenever you open the server, just wait for it to finish booting, and then type 'help' into the console, you will be met with a list of commands then.
 
+---
+
 # Tips, tricks, and ball knowledge
 
 ## Updating your game.
