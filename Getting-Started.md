@@ -48,6 +48,8 @@ Basically, just use the makeprivate command as shown below.
 
 This way, you don't risk players hopping in your game while you edit stuff, and seeing things they shouldn't see until later.
 
+Once the server is open (by opening Intersect Server.exe), go into the Client.exe, and make an account, you will use those credentials for the Editor.exe, so don't forget them!
+
 ## Editor sync
 
 For your Editor changes to sync, you don't _have_ to close the client entirely, just log out, and once you make your changes, log back in!
